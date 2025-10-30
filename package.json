@@ -1,0 +1,18 @@
+{
+  "name": "petshop-supremo",
+  "version": "1.0.0",
+  "description": "Petshop Supremo",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "Petshop"
+  ],
+  "author": "Alicia Soares",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
